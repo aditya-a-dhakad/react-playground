@@ -1,0 +1,103 @@
+
+body {
+  background-color: #0f172a; 
+  color: #f8fafc; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+
+.app-container {
+  background-color: #1e293b; 
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 450px;
+}
+
+.title {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  color: #38bdf8; 
+}
+
+
+.password-output {
+  display: flex;
+  margin-bottom: 2.5rem;
+  border-radius: 0.5rem;
+  overflow: hidden; 
+}
+
+.password-input {
+  flex-grow: 1;
+  padding: 0.85rem 1rem;
+  font-size: 1.25rem;
+  border: none;
+  outline: none;
+  background-color: #334155; 
+  color: #f8fafc;
+  letter-spacing: 1px;
+}
+
+.password-input::placeholder {
+  color: #94a3b8;
+}
+
+.copy-btn {
+  padding: 0 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  background-color: #0284c7; 
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.copy-btn:hover {
+  background-color: #0369a1; 
+}
+
+.copy-btn:active {
+  background-color: #0c4a6e;
+}
+
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.control-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.1rem;
+}
+
+.range-input {
+  flex-grow: 1;
+  cursor: pointer;
+  accent-color: #38bdf8; 
+}
+
+input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+  accent-color: #38bdf8;
+}
+
+label {
+  cursor: pointer;
+  user-select: none; 
+}
